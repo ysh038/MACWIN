@@ -27,6 +27,10 @@
 </p>
 
 <p align="center">
+  <img src="docs/images/demo.svg" width="760" alt="A file name made on a Mac shows up with its Korean letters pulled apart on Windows; after MACWIN fixes it, Windows shows it correctly">
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/scanned-en-dark.png">
     <img src="docs/screenshots/scanned-en-light.png" width="466" alt="MACWIN listing file names in a folder that would break on Windows">
